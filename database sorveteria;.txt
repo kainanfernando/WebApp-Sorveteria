@@ -1,0 +1,24 @@
+create database sorveteria;
+use sorveteria;
+
+create table estoque (id int not null primary key auto_increment,
+sabor varchar(20) not null,
+tipo varchar(15) not null,
+marca varchar(20) not null,
+preco float not null,
+quantidade int not null);
+INSERT into estoque VALUES(1,"uva","picole","frutos",2,4);
+
+create table pedidos (id int not null primary key auto_increment,
+sabor varchar(20) not null,
+tipo varchar(15) not null,
+marca varchar(20) not null,
+preco float not null,
+quantidade int not null,
+dia date not null);
+INSERT into pedidos VALUES(1,"napolitano","pote","tradicional",21.99,32,"2025-12-27");
+
+create table usuarios (id int not null primary key auto_increment,
+usuario varchar(50) not null,
+senha varchar(255) not null);
+Insert into usuarios (1,"admin","admin")
